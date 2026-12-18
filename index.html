@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Heaven — Книжковий Рай</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffaf5;
+    color: #352b28;
+}
+
+/* Шапка сайту */
+header {
+    background: #593b4b;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ffd9b5;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #ffd9b5;
+}
+
+/* Головний екран */
+.hero {
+    min-height: 430px;
+    padding: 80px 10%;
+    background: linear-gradient(120deg, #f4d8cc, #ead5e5);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #593b4b;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #754d63;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background: #593b4b;
+}
+
+.hero-icon {
+    font-size: 150px;
+}
+
+/* Заголовки */
+section {
+    padding: 60px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    color: #593b4b;
+    margin-bottom: 35px;
+}
+
+/* Переваги */
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.feature {
+    background: white;
+    padding: 25px;
+    width: 250px;
+    text-align: center;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px #00000010;
+}
+
+.feature .emoji {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+/* Книжки */
+.books {
+    background: #f8eee9;
+}
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 25px;
+}
+
+.book {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px #00000012;
+    transition: 0.3s;
+}
+
+.book:hover {
+    transform: translateY(-7px);
+}
+
+.cover {
+    height: 190px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 65px;
+    margin-bottom: 18px;
+}
+
+.book h3 {
+    color: #593b4b;
+    margin-bottom: 10px;
+}
+
+.book p {
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #a45b70;
+    margin-bottom: 15px;
+}
+
+.search {
+    display: block;
+    margin: 0 auto 30px;
+    width: 100%;
+    max-width: 450px;
+    padding: 14px;
+    border: 1px solid #d6b9c5;
+    border-radius: 25px;
+    font-size: 16px;
+    outline: none;
+}
+
+/* Про нас */
+.about {
+    text-align: center;
+    max-width: 850px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+/* Контакти */
+.contacts {
+    background: #ead5e5;
+    text-align: center;
+    line-height: 2;
+}
+
+/* Підвал */
+footer {
+    background: #593b4b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero-icon {
+        font-size: 90px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Шапка -->
+<header>
+    <div class="logo">📚 Book Heaven</div>
+    <nav>
+        <a href="#home">Головна</a>
+        <a href="#books">Книги</a>
+        <a href="#about">Про нас</a>
+        <a href="#contacts">Контакти</a>
+    </nav>
+</header>
+
+<!-- Головна сторінка -->
+<div class="hero" id="home">
+    <div class="hero-text">
+        <h1>Ласкаво просимо у Book Heaven!</h1>
+        <p>
+            Твій маленький книжковий всесвіт.
+            Відкривай нові історії, знаходь улюблені книги
+            та поринай у світ фантазії!
+        </p>
+        <a href="#books" class="btn">Переглянути книги</a>
+    </div>
+    <div class="hero-icon">📖</div>
+</div>
+
+<!-- Переваги -->
+<section>
+    <h2 class="section-title">Чому саме Book Heaven?</h2>
+
+    <div class="features">
+        <div class="feature">
+            <div class="emoji">📚</div>
+            <h3>Великий вибір</h3>
+            <p>Книги на будь-який смак та інтерес.</p>
+        </div>
+
+        <div class="feature">
+            <div class="emoji">💖</div>
+            <h3>Затишна атмосфера</h3>
+            <p>Місце, де кожен знайде свою історію.</p>
+        </div>
+
+        <div class="feature">
+            <div class="emoji">🌟</div>
+            <h3>Цікаві відкриття</h3>
+            <p>Нові автори та неймовірні пригоди.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Каталог книг -->
+<section class="books" id="books">
+    <h2 class="section-title">Наші популярні книги</h2>
+
+    <input
+        type="text"
+        class="search"
+        id="search"
+        placeholder="🔍 Знайти книгу..."
+    >
+
+    <div class="book-grid" id="bookGrid">
+
+        <div class="book">
+            <div class="cover" style="background:#f5d6d0;">🌹</div>
+            <h3>Маленький принц</h3>
+            <p>Антуан де Сент-Екзюпері</p>
+            <div class="price">250 грн</div>
+            <button class="btn" onclick="orderBook('Маленький принц')">
+                Обрати книгу
+            </button>
+        </div>
+
+        <div class="book">
+            <div class="cover" style="background:#d6e8d5;">🌿</div>
+            <h3>Гаррі Поттер</h3>
+            <p>Джоан Роулінг</p>
+            <div class="price">320 грн</div>
+            <button class="btn" onclick="orderBook('Гаррі Поттер')">
+                Обрати книгу
+            </button>
+        </div>
+
+        <div class="book">
+            <div class="cover" style="background:#e5d9f2;">🌙</div>
+            <h3>Аліса в Країні Див</h3>
+            <p>Льюїс Керрол</p>
+            <div class="price">280 грн</div>
+            <button class="btn" onclick="orderBook('Аліса в Країні Див')">
+                Обрати книгу
+            </button>
+        </div>
+
+        <div class="book">
+            <div class="cover" style="background:#f8e6b8;">⭐</div>
+            <h3>Хроніки Нарнії</h3>
+            <p>Клайв Льюїс</p>
+            <div class="price">350 грн</div>
+            <button class="btn" onclick="orderBook('Хроніки Нарнії')">
+                Обрати книгу
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<!-- Про нас -->
+<section id="about">
+    <h2 class="section-title">Про Book Heaven</h2>
+    <div class="about">
+        <p>
+            Book Heaven — це вигаданий книжковий магазин,
+            створений для справжніх поціновувачів читання.
+            Наша мета — заохочувати людей читати,
+            відкривати нові світи та знаходити натхнення
+            на сторінках улюблених книг.
+        </p>
+        <p>
+            Ми віримо, що кожна книга може змінити
+            настрій, подарувати знання та надихнути
+            на нові звершення!
+        </p>
+    </div>
+</section>
+
+<!-- Контакти -->
+<section class="contacts" id="contacts">
+    <h2 class="section-title">Зв'яжіться з нами</h2>
+    <p>📧 Email: bookheaven@gmail.com</p>
+    <p>📱 Телефон: +380 00 123 45 67</p>
+    <p>📍 Україна</p>
+    <p>Ми завжди раді новим читачам! 💗</p>
+</section>
+
+<!-- Підвал -->
+<footer>
+    <p>© 2026 Book Heaven | Створено з любов'ю до книг 📚</p>
+</footer>
+
+<script>
+// Пошук книг
+document.getElementById("search").addEventListener("input", function() {
+    let value = this.value.toLowerCase();
+    let books = document.querySelectorAll(".book");
+
+    books.forEach(function(book) {
+        let name = book.innerText.toLowerCase();
+
+        if (name.includes(value)) {
+            book.style.display = "block";
+        } else {
+            book.style.display = "none";
+        }
+    });
+});
+
+// Кнопка вибору книги
+function orderBook(name) {
+    alert("Ви обрали книгу: " + name +
+          "\nДякуємо за відвідування Book Heaven! 💖");
+}
+</script>
+
+</body>
+</html>
